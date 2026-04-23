@@ -73,9 +73,7 @@ if (menuBtn && navLinks) {
 
       if (window.innerWidth <= 900) {
         closeMenu();
-        setTimeout(() => {
-          smoothScrollToTarget(targetId);
-        }, 220);
+        smoothScrollToTarget(targetId);
       } else {
         smoothScrollToTarget(targetId);
       }
